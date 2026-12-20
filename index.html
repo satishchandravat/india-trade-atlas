@@ -47,7 +47,7 @@ header{border-bottom:0;padding:20px 0}
 footer .contact{margin-top:8px}footer .contact a{font-weight:600}.voices{grid-column:1/-1;padding:20px clamp(16px,3vw,32px);background:#fff;border:1px solid #b6c9ca;border-radius:6px}.voices h3{margin:0;font-size:28px}.voices .credit{margin:6px 0 12px}.voice{padding:18px 0 8px;border-top:1px solid #d1dddc}.voicehead{display:flex;align-items:center;gap:8px 15px;flex-wrap:wrap}.voicehead span{font:600 13px Arial;color:#185f55;background:#e7f4ef;padding:4px 9px;border-radius:4px}.voice p{margin:8px 0 12px;max-width:85ch}.voice a{font-size:14px} 
 .mapbar,.mapinfo,.mapkey{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.mapbar{margin:24px 0 16px;align-items:end}.mapbar label{width:min(100%,410px)}.mapbar button{padding:12px 16px}.mapbar button[aria-pressed=true]{background:#124d51;border-color:#124d51}.canvasMap,#map{background:#102f41!important}.canvasMap{border-radius:12px 12px 0 0;overflow:hidden}#map{display:block;touch-action:manipulation}#map .pin{cursor:pointer}#map .pin:hover circle,#map .pin:focus circle{stroke:#fff;stroke-width:4}#map text{pointer-events:none;paint-order:stroke;stroke:#102f41;stroke-width:4;stroke-linejoin:round;font:bold 13px Arial;fill:#fff}.mapkey{justify-content:center;color:white;padding:14px;font-size:14px;gap:12px 22px}.mapkey span:before{content:'';display:inline-block;background:#ffc875;width:10px;height:10px;border-radius:50%;margin-right:7px}.mapkey span:nth-child(2):before{background:#61dfc0}.mapkey span:last-child:before{background:#ff927b}.mapinfo{padding:22px;background:#e8f2ee;border-radius:0 0 12px 12px}.mapinfo h3{margin:0 0 6px}.mapnote{font-size:14px;max-width:none}.mapinfo .btn:first-child{background:#124d51;border-color:#124d51}
 @media(max-width:700px){.mapbar label{width:100%}.mapkey{font-size:12px;gap:10px;padding:12px 4px}.mapinfo{padding:16px}.mapinfo h3{font-size:23px}.mapinfo .actions{gap:6px}.mapinfo .btn{padding:10px 8px}}
-</style>
+#visits{margin-top:18px;border-top:1px solid #cedbd9;padding-top:14px}.visitrow{display:flex;gap:10px 26px;flex-wrap:wrap;align-items:center}.visitrow strong{font-size:18px;color:#124d51;margin-left:6px;font-variant-numeric:tabular-nums}#visits p{font-size:13px;max-width:none;margin:5px 0} </style>
 <header><a class=brand href="#"><svg style="width:34px" viewBox="0 0 36 36" fill="none" stroke="#164fa7" stroke-width="2"><circle cx="18" cy="18" r="16"/><ellipse cx="18" cy="18" rx="8" ry="16"/><path d="M2 18H34M6 8Q18 14 30 8M6 28Q18 22 30 28"/></svg>India Trade Atlas</a><nav><a href="#products">Products</a><a href="#tracker">Map</a><a href="#trade">Trade data</a><a href="#directory">Find a country</a><a href="#brief">EU–India guide</a><a href="#press">News &amp; views</a><a href="#sources">Sources</a></nav></header>
 <main><section id=guide><!-- The MIT License (MIT)
 
@@ -321,7 +321,7 @@ SOFTWARE.
 <div class=grid><article><h3><a href="https://mp.intgrow.co/trade-agreements">MP trade portal</a></h3><p>Explore products and destination markets. Use the benefit finder to compare rates for exports from India.</p></article>
 <article><h3><a href="https://www.icegate.gov.in/Webappl/Ftp">ICEGATE</a></h3><p>Find Indian customs codes. We matched 15 of our 18 entries. This directory also covers narrower preferences. A missing code alone does not tell you whether a deal is active.</p></article>
 <article><h3><a href="https://arthdrishti.com/trade-deals/">ArthDrishti</a></h3><p>Follow talks and reviews. Its October 2026 snapshot counted 38 records, including investment agreements and negotiations. Those categories extend beyond our signed register.</p></article></div>
-<h3><a href="https://rtais.wto.org/UI/PublicSearchByCr.aspx">WTO agreement search</a></h3><p>Use the WTO to compare signing, notification and start dates. For South Asia’s SAFTA deal we use the WTO signature date of 6 January 2004. ICEGATE lists 4 January. Neither date marks the start of tariff cuts.</p><h3>Official records and datasets</h3><div id=links></div></section></main><footer>India Trade Atlas · Independent research project · Updated 19 December 2026<div class="contact">Contact · <a href="https://www.linkedin.com/in/satish-chandra-ravat-093663196/" target="_blank" rel="noopener noreferrer">Satish Chandra Ravat on LinkedIn</a></div></footer>
+<h3><a href="https://rtais.wto.org/UI/PublicSearchByCr.aspx">WTO agreement search</a></h3><p>Use the WTO to compare signing, notification and start dates. For South Asia’s SAFTA deal we use the WTO signature date of 6 January 2004. ICEGATE lists 4 January. Neither date marks the start of tariff cuts.</p><h3>Official records and datasets</h3><div id=links></div></section></main><footer>India Trade Atlas · Independent research project · Updated 19 December 2026<div class="contact">Contact · <a href="https://www.linkedin.com/in/satish-chandra-ravat-093663196/" target="_blank" rel="noopener noreferrer">Satish Chandra Ravat on LinkedIn</a></div><div id=visits hidden><div class=visitrow><span>Visits today <strong id=todayVisits></strong></span><span>Total visits <strong id=allVisits></strong></span></div><p>GitHub Pages visits since 20 December 2026 · Counted once per browser each day (IST). A local date prevents repeat counts on refresh.</p></div></footer>
 <script>
 const $=id=>document.getElementById(id)
 const sectors=[
@@ -556,4 +556,29 @@ $('list').addEventListener('click',e=>{
 for(const [id,code] of [['spiceStory','09042'],['cottonStory','5208']]){
  $(id).onclick=()=>{$('way').value='eu';$('item').value=code;products()}
 }
+
+async function visitCount(){
+ const base='https://india-trade-atlas-visits.halebeech512.chatgpt.site/visit'
+ const key='india-trade-atlas:lastVisit'
+ const day=new Date(Date.now()+19800000).toISOString().slice(0,10)
+ let add=false
+ try{
+  add=location.origin==='https://satishchandravat.github.io'&&location.pathname.startsWith('/india-trade-atlas/')&&localStorage.getItem(key)!==day&&navigator.doNotTrack!=='1'&&!navigator.globalPrivacyControl&&!navigator.webdriver
+ }catch{}
+ const request=await fetch(base,{method:add?'POST':'GET',body:add?'india-trade-atlas':undefined,credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store'})
+ if(!request.ok)throw Error('Unavailable')
+ const values=await request.json()
+ if(!Number.isSafeInteger(values.total)||!Number.isSafeInteger(values.today))throw Error('Invalid counter')
+ if(add)try{localStorage.setItem(key,values.day)}catch{}
+ $('todayVisits').textContent=values.today.toLocaleString('en-IN')
+ $('allVisits').textContent=values.total.toLocaleString('en-IN')
+ $('visits').hidden=false
+}
+function loadVisits(){
+ const run=()=>visitCount().catch(()=>{})
+ if(navigator.locks) navigator.locks.request('atlas-visits',run).catch(()=>{})
+ else run()
+}
+if(document.visibilityState==='visible')loadVisits()
+else document.addEventListener('visibilitychange',loadVisits,{once:true})
 </script></html>
