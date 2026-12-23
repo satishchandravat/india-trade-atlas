@@ -1,7 +1,7 @@
 name: Daily FTA news
 on:
   schedule:
-    - cron: '45 2 * * *'
+    - cron: '45 2,8,14 * * *'
   workflow_dispatch:
 permissions:
   contents: write
