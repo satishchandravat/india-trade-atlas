@@ -49,6 +49,10 @@ def download(feed):
         print('::warning::Feed unavailable:',url.urlparse(feed).hostname,type(error).__name__)
         return None
 
+def usable(title):
+    # Reject recycled broadcasts and undated predictions about deals already signed.
+    return not re.search(r'^\s*\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}\s*\||\b(?:to sign|will sign)\b.{0,45}\btomorrow\b',title,re.I)
+
 def matching(name,rows,publisher=None):
     partner=topics[name][1]
     items=[]
@@ -56,7 +60,7 @@ def matching(name,rows,publisher=None):
         source=publisher or (row.findtext('source') or '').strip()
         title=html.unescape(row.findtext('title') or '').removesuffix(' - '+source).strip()
         link=(row.findtext('link') or '').strip()
-        if not source or not title or len(title)>300:continue
+        if not usable(title) or not source or not title or len(title)>300:continue
         if publisher:
             if not link.startswith('https://'+url.urlparse(publishers[publisher]).hostname+'/'):continue
         elif not link.startswith('https://news.google.com/rss/articles/'):continue
@@ -99,6 +103,7 @@ def main():
         checked=now.isoformat() if rows is not None or items else previous.get('checked')
         unique=[];seen=set();outlets=set()
         for story in sorted(items+previous.get('items',[]),key=lambda x:x['date'],reverse=True):
+            if not usable(story['title']):continue
             if now-dt.datetime.fromisoformat(story['date'])>dt.timedelta(days=30):continue
             key=re.sub(r'\W','',story['title'].lower())[:65]
             if key in seen or story['source'] in outlets:continue
