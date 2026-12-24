@@ -39,3 +39,29 @@ assert all(r[3] is None and r[4] in ('A','U','TRQ') for r in exports)
 assert [r[3] for r in imports if r[1]=='85176290']==['11.0','22.0']
 assert all(uk['volumes'][r[6]-1].startswith('https://assets.publishing.service.gov.uk/') for r in uk['rows'])
 print('UK index passed')
+history=read('history.json')
+assert list(history['years'])==list(map(str,range(2019,2024)))
+for y,partners in history['years'].items():
+    assert 400<sum(len(values) for values in partners.values())<500
+    assert all(set(t)<=set('XM') and min(t.values())>=0 for t in partners.values())
+assert len(history['chapters'])==14
+for name,lines in history['chapters'].items():
+    for flow in 'XM':
+        assert abs(sum(t.get(flow,0) for t in lines.values())-data['trade'][name][flow])<1
+from html.parser import HTMLParser
+class Links(HTMLParser):
+    ids=set()
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if 'id' in a:
+            assert a['id'] not in self.ids,a['id']
+            self.ids.add(a['id'])
+        for key in ('href','src'):
+            path=a.get(key,'')
+            if path and not path.startswith(('#','https:','http:','data:','mailto:')):
+                assert (root/path.partition('?')[0]).is_file(),path
+Links().feed((root/'index.html').read_text())
+print('Historical series, 28 commodity totals and local references passed')
+
+import subprocess, sys
+subprocess.run([sys.executable,str(root/'.github/assets.py'),'--check'],check=True)

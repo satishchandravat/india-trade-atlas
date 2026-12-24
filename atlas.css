@@ -1,0 +1,31 @@
+[hidden]{display:none!important}
+html{scroll-padding-top:100px}
+header{position:sticky;top:0;z-index:9;background:#faf9f4;padding:14px 0;border-bottom:1px solid #cddbd6}
+#compare .pair{top:84px;z-index:2}
+:focus-visible{outline:3px solid #ca611a;outline-offset:3px}
+#numbers,.controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+#numbers{padding:28px 0;color:#174d4d}
+#numbers b{display:block;font: bold clamp(27px,3vw,44px) Georgia}
+#map{width:100%;height:auto}
+#mapInfo{max-width:100%;overflow-wrap:anywhere}
+#mapInfo p{margin:10px 0}
+.controls select,#analysis select{min-width:0;width:100%}
+.warning{border-left:4px solid #ab4b20;padding:12px;background:#fff1dd}
+#analysis{background:#edf3ec;padding:20px;margin:24px 0}
+#chart{margin:20px 0}
+.bar{display:grid;grid-template-columns:minmax(70px,1fr) 2fr 1fr;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid #ccd9d2;overflow-wrap:anywhere}
+.bar i{height:13px;background:#14655e}
+.bar:hover{background:#fff}
+#guide .actions{background:transparent;padding-left:0}
+@media(min-width:761px){#guide #quicklinks{display:none}}
+@media(max-width:1010px){header nav{flex-wrap:nowrap;overflow:auto;width:100%;white-space:nowrap;justify-content:flex-start;padding:5px}header{padding:6px 0;gap:3px}#compare .pair{position:static}html{scroll-padding-top:120px}}
+@media(max-width:760px){#numbers,.controls{grid-template-columns:repeat(2,minmax(0,1fr))}#guide .actions .btn{display:none}#guide .actions{display:block;padding:10px 0}#guide #quicklinks{width:100%}.bar{grid-template-columns:1fr 1fr;font-size:14px}.bar i{grid-row:2;grid-column:1/-1}.mapinfo .actions{display:flex;flex-wrap:wrap}}
+#menuToggle{display:none}
+@media(max-width:1120px){
+ header{flex-direction:row;justify-content:space-between}
+ #menuToggle{display:block;padding:8px 10px}
+ #menuToggle[aria-expanded=false]+nav{display:none}
+ header nav{position:absolute;top:100%;background:#faf9f4;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px;width:100%;box-shadow:0 8px 14px #102f411a}
+ header nav a{padding:6px 0}
+}
+@media(max-width:440px){.brand{font-size:19px;gap:4px}.brand svg{width:24px!important}header nav{font-size:14px}}
