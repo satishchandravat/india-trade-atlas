@@ -1,6 +1,6 @@
 {
   "European Union (EU)": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": [
       {
@@ -31,7 +31,7 @@
   },
   "New Zealand": {
     "checked": "2026-12-25T20:05:33.964975+00:00",
-    "limited": false,
+    "limited": true,
     "items": [
       {
         "title": "India-NZ FTA Includes Safeguards For Kashmir Apple Industry: Sitharaman",
@@ -60,14 +60,27 @@
     ]
   },
   "Oman": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
-    "limited": false,
-    "items": []
-  },
-  "United Kingdom (UK)": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": [
+      {
+        "title": "India-Oman CEPA takes effect: 98% duty",
+        "source": "DD News",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTEJJcUJMNlBqZzdpcnFpeDk2dVdiRVk0WU0yVm9CaXcxa2lEY21OT1R5d0p5QTg5MGVlYTYteTVwbXdGV21NZ0EyZUcxd0hOWXk0a1ZFOG8wZmdubW16MnVvQnZHYUE2b00zYnowdlc2U1Y2d2FNTFZUVXdTR0pJSG5fOXBxWEVNWlFYWEFfSWEzX0dvck8wSWhyQW1GNTNNOWh2aWpFOGRodmYtb3d5czVvTW01TUpobkwtYWRXaV85OWs?oc=5",
+        "date": "2026-12-25T04:58:56+00:00"
+      }
+    ]
+  },
+  "United Kingdom (UK)": {
+    "checked": "2026-12-26T09:02:04.593036+00:00",
+    "limited": false,
+    "items": [
+      {
+        "title": "India-UK free trade deal implementation propels ties in 2026",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/economy/india-uk-free-trade-deal-implementation-propels-ties-in-2026/article71858570.ece",
+        "date": "2026-12-26T08:26:43+00:00"
+      },
       {
         "title": "What the UK trade deal means for Indian whisky",
         "source": "The Spirits Business",
@@ -85,17 +98,11 @@
         "source": "ThePrint",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb3pnNFdxazlRT2tMN0Jka1NGRXhoNjJ0MWQxX01nQjl0WlR1SG51VUFBbzByRl9RS2Q3b1BKVHk3TFhhNGlpX2lCcEIyZXlMNEUtb3MzSWUweDd1THpLSmVXRm85MmRaek5JRnZwRXlzM1Y3eW5ReUtkX3JDUmRielRDOEg4NUFOb2M2c2R6MjBmb3lNdS1UR19KYkx5RE9BMGxLbjB0cWNxMHlhUG5ZNzV4V1ZjekwwMmQ3UDJWSdIBxAFBVV95cUxNTkowVTFCbEpFWXk5b0Fqa29neDBVQVRtOFg5a00tbEF5UDBOZUdpRFMtbmxmTnE1WDdNNV9DX0pfSEdHUmJ2Y3Bfc05IMDZwT193c3FPN3NXNktYZGtxdXp5R1hVM3ZBODVqQ09ZMVVKMy1WREk4eG5iN0hEQnJxRWRSY0hCQVF2a1l1N1F0Ry1JUm10NFljN1dVamgtcUExX2VIVkNrYkJ6RHdwYVZVc0QtQ1BZUHZMRnBlZVNDaExHT3Z2?oc=5",
         "date": "2026-12-21T08:13:25+00:00"
-      },
-      {
-        "title": "India fully committed to UK trade pact, seeks fix for Scotch whisky tariff issue",
-        "source": "Cityairnews",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2pRemJjUFplVzhWTnNIRGRmakZwOVZJQk9udW54enk1aWxKZGpXclNBMG10SmxzaFBaQ3dhYXF2d19xb1NETGxYXzlrNGhrWEFsWUMtV2tIMUZ4d2FZQzgyS3hpZkJzQjVOMjROaEw4Y3VuWUV1YlRPcEpLUzVlNHZBMzJ4b0N3TFhIaThHemNacHg0S25tbXQwNG9Ubll6TDFlc1pQMDJfdlZjakY1ZjQwU1hLUQ?oc=5",
-        "date": "2026-12-20T03:17:29+00:00"
       }
     ]
   },
   "European Free Trade Association (EFTA)": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": [
       {
@@ -125,7 +132,7 @@
     ]
   },
   "Australia": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": [
       {
@@ -143,32 +150,32 @@
     ]
   },
   "United Arab Emirates (UAE)": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": []
   },
   "Mauritius": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": []
   },
   "Malaysia": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": []
   },
   "Japan": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": []
   },
   "Nepal": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": []
   },
   "ASEAN": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": [
       {
@@ -198,14 +205,14 @@
     ]
   },
   "South Korea": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": [
       {
         "title": "India-South Korea CEPA 2.0 to boost Industrial ties, supply chains: Ambassador",
         "source": "The Economic Times",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZHN4Y1FFd0RaT1pqVXAtOVJ4M202TlBYYko5NUtXTy1qaTFTbGpjc3lzdWdUQVNsOXFVRFZFTlRlSEhHOHNHblBRWDJOdUxGZ25aZUhoU2NpeTRWMW8xNENZYjZUdTE0TXhCelhnT2NzQjUwUW8yVHJfRHdibWdWUlhycnhaYUhoMUFJeGJneklZY0dZSVM2eUJGYWdwbGh5NEYtS05XcjJLbU82dS1TVnR2WWhDZmJaVFd5SkVHUHJON242UmgxRzZSaFlBZHBKcWd1ckFoUThkd05ISkU00gHkAUFVX3lxTE5BanVWOHFMWGxVaVZ6R0FTQUhXRkotWE16bFJZbjNCQ055bHlDeW5ob2lfNkRYWG9tUEtuTENnbE5IUEtxZW4wdnY4d3hBSXg5ai1WWEY5NGtORWM5ZzBhN2QtLU9VYlJ3dUtXemNSaERNSDkwTmQzY211dUlsbERtUEwwcEFRR0NpOU9meTFqdFE5bDRnOFRQY3AtYld3TllKbE0tTE5zTnM0UXpmSzJ6dF9NdFVfakRXbEhRaG12U0VTSGM4MThhMk1GS1pVQVZTVGUtTlo1QUpqQnppTl9EWm9UdQ?oc=5",
-        "date": "2026-12-17T07:27:30+00:00"
+        "date": "2026-12-17T08:00:00+00:00"
       },
       {
         "title": "India, South Korea Aim for Win-Win CEPA 2.0 Deal With Stronger Industrial and Supply Chain Ties",
@@ -222,17 +229,17 @@
     ]
   },
   "Singapore": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": []
   },
   "South Asia": {
-    "checked": "2026-12-25T09:29:04.684358+00:00",
-    "limited": true,
+    "checked": "2026-12-26T09:02:04.593036+00:00",
+    "limited": false,
     "items": []
   },
   "Thailand": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": [
       {
@@ -244,9 +251,21 @@
     ]
   },
   "Sri Lanka": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": [
+      {
+        "title": "India and Sri Lanka resume ETCA trade talks stalled since 2024",
+        "source": "Decode Civils",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOemJMUFY5SmdLbS16anBXcm04cDRhaF9QcGNGUGt1ZFVkQTc1MU5qV1Z1VlVsVW9oN2pGOGlOVFp2dWF0dkY4YWJnc1B2QTBiY1pZRFFPdVBuMDJidGwzN0w1UzhiZVplcE5oRmJKZU5PYmdXQkl2T2dhbWdXeEFVLWFpYVRVb3JwWDB1cm03UFQ1U1dKcmxZTnJBQ2hwQlN5TVZ1OERXUnRCOE1pNG5MNWZtNkkxX2NSd1ppYlp6U0VSTXVSZmdfd3JPeHpWTGt3WVp5NzJqY3JpLU1JcGtSelo4T1haNWRWaVNz?oc=5",
+        "date": "2026-12-26T01:30:01+00:00"
+      },
+      {
+        "title": "Resumed ETCA talks mark inflection point in India-Sri Lanka economic ties: Santosh Jha",
+        "source": "Island.lk",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOejBJa3Rsc29FVDZKY1VqbWhUa1NGSHNMTExQdHNJMDVvdXFxZW9QdTloZ3FreG5PT3JQSjEtYjBVY0pzTS11YXpkQXhQTENEYmo5Y3dtNzNxMV9kVTdFM2VoT3hIRWdkMlF1WFgwSk1ldnVoOWRjZ0s4cUdfSnFRbnRGNWZ6UHdyRnhvTXl6SjNCcU95SWU2Q1R2Q2JTU1FVZzB2YjdPbw?oc=5",
+        "date": "2026-12-26T00:04:01+00:00"
+      },
       {
         "title": "India-SL target expansion through ISFTA, ETCA",
         "source": "The Morning",
@@ -254,27 +273,15 @@
         "date": "2026-12-25T06:34:30+00:00"
       },
       {
-        "title": "India, Lanka seek deeper economic ties amid ETCA talks",
-        "source": "Island.lk",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CZzJoV1NpOW53UGNrU3lZN3N5bzItU0FxTExLZ1lydXEtaGNMN3d4b2NHd1JxZVV6bEh2aVVIZXRYNDkxQVJod3NyM3U0U3prTnZLU2R4T0JNVFJxTU5qYWF4WWJSOExVcTBrbi1BNktwZ0lwMGZpcjRta0s?oc=5",
-        "date": "2026-12-25T05:54:16+00:00"
-      },
-      {
         "title": "India-Sri Lanka economic partnership set for further expansion through FTA and ETCA",
         "source": "Ada Derana",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBYMG5OdkRyelBldmVmazVZTzR0Ni1TNEpIUnpscUdDb2RNNFQyUzdDWTJsa3JhSnFhbkZoMS00Yi1JRkJ0X3RB?oc=5",
         "date": "2026-12-24T18:44:56+00:00"
-      },
-      {
-        "title": "Sri Lanka Latest Breaking News and Headlines - Print Edition No discussion on ETCA with India: Nalinda",
-        "source": "Daily Mirror - Sri Lanka",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWW1wMXMzY3VrMkUzWHhNT0Y5MWJGX2x4aGc3dVNveDZNd3FsY2hVN05aNEFVRmIteUZDekJqQWJHUnVCUU9GN0UzcmF0dTlfT0lJbE8yMl9LczZCQ1FibXRlQzF6NnRMOGhkcGo2SmxDcTF1OEx2SkRfcHU3Y0dxRUQzdHQtaXJPNTF1UW5mRnZlT28ySjBLNkpiNTN1NXM?oc=5",
-        "date": "2026-12-24T17:13:11+00:00"
       }
     ]
   },
   "Bhutan": {
-    "checked": "2026-12-25T20:05:33.964975+00:00",
+    "checked": "2026-12-26T09:02:04.593036+00:00",
     "limited": false,
     "items": []
   }
