@@ -1,7 +1,7 @@
 {
   "European Union (EU)": {
-    "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "checked": "2026-12-28T23:56:47.809624+00:00",
+    "limited": true,
     "items": [
       {
         "title": "Wrap 2026: India seals EU trade deal, hosts BRICS summit",
@@ -31,7 +31,7 @@
   },
   "New Zealand": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": [
       {
         "title": "PM Modi shares article highlighting benefits of India-New Zealand FTA",
@@ -61,7 +61,7 @@
   },
   "Oman": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": [
       {
         "title": "India-Oman CEPA takes effect: 98% duty",
@@ -72,8 +72,8 @@
     ]
   },
   "United Kingdom (UK)": {
-    "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "checked": "2026-12-28T23:56:47.809624+00:00",
+    "limited": true,
     "items": [
       {
         "title": "50,000 Litres Of Scotch Whisky Stuck: Why India May Amend UK Trade Deal",
@@ -103,7 +103,7 @@
   },
   "European Free Trade Association (EFTA)": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": [
       {
         "title": "India and Switzerland Push Bilateral Investment Treaty Under TEPA",
@@ -132,8 +132,8 @@
     ]
   },
   "Australia": {
-    "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "checked": "2026-12-28T23:56:47.809624+00:00",
+    "limited": true,
     "items": [
       {
         "title": "India–Australia ECTA: Nearly 4 years on, who is capturing agricultural gains?",
@@ -151,17 +151,17 @@
   },
   "United Arab Emirates (UAE)": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": []
   },
   "Mauritius": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": []
   },
   "Malaysia": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": []
   },
   "Japan": {
@@ -171,12 +171,12 @@
   },
   "Nepal": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": []
   },
   "ASEAN": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": [
       {
         "title": "India, Thailand discuss boosting trade, investment and AITIGA review",
@@ -206,7 +206,7 @@
   },
   "South Korea": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": [
       {
         "title": "India-South Korea CEPA 2.0 to boost Industrial ties, supply chains: Ambassador",
@@ -230,7 +230,7 @@
   },
   "Singapore": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": []
   },
   "South Asia": {
@@ -240,7 +240,7 @@
   },
   "Thailand": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": [
       {
         "title": "India, Thailand discuss boosting trade, investment and AITIGA review",
@@ -252,7 +252,7 @@
   },
   "Sri Lanka": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": [
       {
         "title": "India and Sri Lanka resume ETCA trade talks stalled since 2024",
@@ -282,7 +282,7 @@
   },
   "Bhutan": {
     "checked": "2026-12-28T10:21:38.511842+00:00",
-    "limited": false,
+    "limited": true,
     "items": []
   }
 }
