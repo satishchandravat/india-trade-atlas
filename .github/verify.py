@@ -65,3 +65,12 @@ print('Historical series, 28 commodity totals and local references passed')
 
 import subprocess, sys
 subprocess.run([sys.executable,str(root/'.github/assets.py'),'--check'],check=True)
+posts=read('writing.json')
+assert len({p['id'] for p in posts})==len(posts)
+for post in posts:
+    assert re.fullmatch('[a-z0-9-]+',post['id']) and not post['id'].startswith('guide-')
+    assert post['kind'] in ('Article','Thought')
+    assert post['partner'] in {'',*(r[0] for r in register)}
+    assert all(post[k].strip() for k in ['title','author','body','date'])
+    assert all(link.startswith('https://') for link in post['sources'])
+print('Journal IDs, partner links and editorial fields passed')

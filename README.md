@@ -20,3 +20,11 @@ Run the same independent Playwright cases against both targets. A failing case p
 node .github/audit.cjs http://localhost:8790/
 node .github/audit.cjs https://satishchandravat.github.io/india-trade-atlas/
 ```
+
+## Writing for the Journal
+
+Open the local site at `#studio` to write an article or thought. Choose a country or bloc to include it under Further reading in its guide. Leave the partner as General for cross-cutting pieces. Use blank lines between paragraphs and put headings on their own line starting with `## `. Add a blank line after each heading. Links in the source field must use HTTPS.
+
+The local form remembers one draft in that browser on that exact origin. Download a backup before clearing browser data. The exported writing.json contains the new entry followed by the collection loaded when you opened the page. Review byline, date, sources and changes before merging it with the latest repository copy. Keep existing IDs stable for shared links. Run `python3 .github/assets.py` and `python3 .github/verify.py` and preview again. Replacing the file does not deploy the site. Test the local form with `node .github/journal-check.cjs http://localhost:8790/`.
+
+The 18 guide pages are generated from the agreement register and research files. The two initial pieces carry the India Trade Atlas byline.

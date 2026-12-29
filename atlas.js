@@ -89,6 +89,8 @@ const usd=v=>v==null?'Unavailable':v.toLocaleString('en-US',{style:'currency',cu
 function profile(m){
  const n=m.n,a=area(n),t=research?.trade[a]
  $('profileStatus').textContent=''
+ $('mapGuide').href=guideURL(n)
+ $('mapGuide').dataset.guide=''
  $('mapInfo').innerHTML='<small>'+(a?'Country':'Regional bloc')+' · '+region(n)+'</small><h3>'+n+'</h3>'+types[m.t]+' · Signed '+m.d+' · '+(m.e==='Pending'?'Awaiting implementation':'In force · '+m.e)+
  (a?'<p>2024 goods · Exports '+usd(t?.X)+' · Imports '+usd(t?.M)+' · Balance '+usd(valueOfTrade(t,'B'))+'</p>':'<p>No comparable bloc total. Choose an individual country in trade data.</p>')+
  '<a href="'+refs[data[m.i][4]][1]+'">Agreement source</a> · <a href="https://comtradeplus.un.org/">UN Comtrade</a>'
@@ -121,7 +123,7 @@ function initAtlas(){
  copyURL(url,'copyStatus')
  }
  $('metric').onchange=drawCharts
- get('./history.json?v=ecf4e4a03424').then(r=>{series=r;drawCharts()}).catch(()=>{$('chart').textContent='Historical file unavailable.'})
+ get('./history.json?v=ecf4e4a03424').then(r=>{series=r;drawCharts();refreshReading()}).catch(()=>{$('chart').textContent='Historical file unavailable.'})
 }
 const sections=['Live animals and animal products','Vegetable products','Fats and oils','Food, drinks and tobacco','Minerals','Chemicals','Plastics and rubber','Hides and leather','Wood and cork','Paper and pulp','Textiles','Footwear and headgear','Stone, ceramics and glass','Precious metals and stones','Base metals','Machinery and electrical goods','Transport equipment','Instruments and clocks','Arms','Miscellaneous manufactures','Art and antiques']
 const total=t=>t?.X==null||t?.M==null?null:t.X+t.M

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "the-journey-of-a-cotton-t-shirt",
+    "kind": "Article",
+    "title": "What a cotton T-shirt can tell us about the EU–India deal",
+    "partner": "European Union (EU)",
+    "author": "India Trade Atlas",
+    "date": "2026-12-29",
+    "body": "Imagine a small clothing business in Tiruppur comparing two orders. One buyer wants cotton T-shirts in Europe. The other wants to sell European shirts in India. The product looks the same on both invoices. Why would the duty calculation change?\n\n## Start with the destination\n\nThe importing market sets the duty. In the Atlas, choose India to the EU and look up HS 61091000. The EU schedule lists a 12% base rate for the cotton line and immediate elimination for qualifying goods once the agreement applies. Switch direction and you are reading a different schedule.\n\n## Follow the paperwork\n\nA tariff line identifies the product. A separate question is whether the goods meet the agreement’s origin requirements. The business needs to check the rule for its particular garment and the evidence it can provide. The shipping address alone cannot settle that question.\n\n## What would a buyer save?\n\nOn a hypothetical ₹1,000 customs value, a change from 12% to zero would reduce duty by ₹120. That figure tells the importer something about cost. It cannot tell a shopper how much the shop will charge. Freight, other taxes and the margins along the way still matter.\n\nThe Atlas register lists the EU agreement as awaiting implementation. Check the official start notice and current customs tariff before using the example for an order.",
+    "sources": ["https://circabc.europa.eu/rest/download/3831571b-6b61-4c42-a6e2-1b0a4832d651#page=642"]
+  },
+  {
+    "id": "a-question-for-the-trade-chart",
+    "kind": "Thought",
+    "title": "What would trade have looked like without the agreement?",
+    "partner": "",
+    "author": "India Trade Atlas",
+    "date": "2026-12-29",
+    "body": "An export chart can give us two years and a difference between them. The most interesting number is the one it cannot show us. What would the same businesses have sold if the agreement had never taken effect?\n\nBefore giving the agreement credit for a rise, I’d want to know what happened to demand in the buying country. Did other suppliers sell more too? Did prices rise while the quantity shipped stayed flat?\n\nTry reading the next trade chart with one question in mind. What else changed that year?",
+    "sources": []
+  }
+]

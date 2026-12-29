@@ -1,0 +1,62 @@
+const assert=require('node:assert/strict')
+const {chromium}=require('playwright')
+const fs=require('node:fs')
+const register=require('../register.json'), posts=require('../writing.json')
+;(async()=>{
+ const b=await chromium.launch({channel:'chrome'})
+ try{
+ for(const width of [1280,390]){
+  const p=await b.newPage({viewport:{width,height:860}})
+  const errors=[]
+  p.on('pageerror',e=>errors.push(e.message))
+  p.setDefaultTimeout(6000)
+  await p.goto(process.argv[2]+'#journal')
+  await p.waitForSelector('.readingLink')
+  await p.selectOption('#genre','Thought')
+  await p.click('.readingLink')
+  assert((await p.innerText('#reader')).includes(posts.find(x=>x.kind==='Thought').title))
+  await p.goBack()
+  await p.selectOption('#genre','Guide')
+  await p.fill('#writingSearch','Singapore')
+  assert.equal(await p.locator('.readingLink').count(),1)
+  await p.click('.readingLink')
+  await p.reload()
+  await p.waitForFunction(()=>document.querySelector('#reader').textContent.includes('Leading Indian exports'))
+  assert.equal(await p.locator('#reader ol li').count(),6)
+  await p.click('#reader a[data-guide]')
+  await p.selectOption('#genre','Guide')
+  while(await p.isVisible('#moreWriting'))await p.click('#moreWriting')
+  assert.equal(await p.locator('.readingLink').count(),register.length)
+  for(const [n,,,,,,url] of register){
+   await p.selectOption('#writingPartner',n)
+   await p.click('.readingLink')
+   assert((await p.innerText('#reader')).includes(n))
+   assert.equal(await p.locator('#reader a[href^="https"]').first().getAttribute('href'),url)
+   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+   await p.click('#reader a[data-guide]')
+  }
+  if(!['127.0.0.1','localhost'].includes(new URL(p.url()).hostname)){
+   assert.equal(await p.locator('#compose').count(),0)
+   assert.deepEqual(errors,[])
+   console.log(width,'Live journal, 18 guides, source links and editor isolation passed')
+   await p.close()
+   continue
+  }
+  await p.click('#studio summary')
+  for(const [name,v] of Object.entries({title:'Testing <em>safe text</em>',author:'QA',body:'First paragraph.\n\n## Second\n\nAnother.',sources:'https://comtradeplus.un.org/'}))await p.fill('#compose [name='+name+']',v)
+  await p.selectOption('#compose [name=partner]','Singapore')
+  await p.reload()
+  await p.click('#studio summary')
+  await p.click('#compose button[type=submit]')
+  assert.equal(await p.locator('#proof h4').first().innerText(),'Second')
+  assert.equal(await p.locator('#proof em').count(),0)
+  const [file]=await Promise.all([p.waitForEvent('download'),p.click('#downloadDraft')])
+  const saved=JSON.parse(fs.readFileSync(await file.path(),'utf8'))
+  assert.equal(saved[0].partner,'Singapore')
+  assert.deepEqual(saved.slice(1),posts)
+  assert.deepEqual(errors,[])
+  console.log(width,'Journal filters, guides, sources, navigation, restored draft, preview and export passed')
+  await p.close()
+ }
+ }finally{await b.close()}
+})()

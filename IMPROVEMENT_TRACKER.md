@@ -45,3 +45,9 @@ Public HTML SHA-256 aecb5ecaf29a3f69823c0cc75abb5a425b776a30f6ae993110c96ecff4ea
 | Canada, USA and United States | Direct updates | No links | Link empty state to matching policy item |
 
 Playwright reproduced every public failure. Only the HS prefix failed locally before this audit. All eight passed locally after correction. Full local browser checks at 390, 820 and 1280 pixels and offline validation passed. The publication, source review and research tasks above remain open.
+
+## Journal · 29 December 2026
+
+- [x] Added separate articles and thoughts, partner filtering, country and bloc guides, related writing, shareable reading links, source links and a localhost draft form with preview and JSON download.
+- [x] Tested the guide list and sources for all 18 register entries, local draft restoration, safe text rendering and download on desktop and phone. Existing browser and map suites passed.
+- [x] Journal release approved. Drafts do not sync between devices or publish from the browser.
