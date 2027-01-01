@@ -1,6 +1,6 @@
 {
   "European Union (EU)": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": [
       {
@@ -30,9 +30,21 @@
     ]
   },
   "New Zealand": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": [
+      {
+        "title": "India, New Zealand sign first city-to-city economic pact under FTA",
+        "source": "Cityairnews",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3B5M1ZnVnU0ZFVzQ1dtV2JtUWIzQk4ta1dGVVNRTDdxdmZuOFZGblQtS29GSVdMRXQ1d1FYMm5GUkdXT2hGelczdXd6cnpoa0NvcjhvdDlxa0VReEJQNHhhUExRb0liNHhGQ0dfN2FXbVhkbTFoMThEYkEzbU5XZmdKR3E4Z1M5RW94MUtZQ2hib1VxeHhqT2YxckdLelprY1o0?oc=5",
+        "date": "2026-12-31T16:54:49+00:00"
+      },
+      {
+        "title": "India notifies fresh duty concessions on wine, honey and fruits under New Zealand trade deal",
+        "source": "ANI News",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON2RTWUVNYmhJWnBRMmN1am9uQk05LWlVM3J0VDlRY1E4dXVlbmFZSGsxV3VyU0thOU5kSVBiSDR6RldFNXVGZWxxUW9pYkp0cWNxaW9weTRVUGxkeGVUTGFqMElHd0pvTDlja2tWbnFkSllTR05xRHhCOXpsNjlwYVlwRWQyMDdPeFMxTmxfeUNuV2lxZTNVYlJpWHk2andfRUUyYjQzejY4N0tWTWxVVUNlenNGSTVBWnN1bGQ4VEtBSUR6V0htX0pwTjMtNHBOUTh5QzFUVUNNZ28?oc=5",
+        "date": "2026-12-31T11:02:00+00:00"
+      },
       {
         "title": "Government Notifies Second Tranche of Tariff Concessions under India–New Zealand Free Trade Agreement with effect from 1st January, 2027",
         "source": "A2Z Taxcorp LLP",
@@ -44,23 +56,11 @@
         "source": "DD News",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUGUzQUtBNDNJZXg0WHBzMFdmTkJ0M0Q4N3NyV1BuOVhVNzJZMzVTNGdIaUZnOGJuSG8xenJZQjNHSGhYZ0NZa0c1ek1VV3VBSGJ3RG9WNDZEbnREMjVsYWhYc2hQbmR0Z3VoWmlGakVka2NOUHBaeDVteXFMYmFyMVp0aGNwa1RQNW9sT0haeGdfWUVDX1dfTWpyVQ?oc=5",
         "date": "2026-12-30T18:30:06+00:00"
-      },
-      {
-        "title": "Apple duty cut part of India-NZ FTA, not US deal: Sitharaman | Hindustan Times",
-        "source": "Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVXhja25rLXJwSTFJRjVwUUlYY2ljLUdCSkFnS1NFYzVkOWJDYUY0anhfQS1JeHNxSXcwcURyamVYeDJHRkFUT3AteUVzOTE2M3F5d0xrQndDNng3Z3JlZUFjSWIzc1BKZ1lkSzRpTy1wT3BDUWZacEUwQjFQcm9keExVVUFhN2k3RFdGOXlOaHNQZ3hQMTEzQmhtcGUzVTdQYXFqY2FmYXpkR1ZmUHQwNHMwSThwLWdENzZaYTVOZU43ZE9iUzhNWFZZV00xd9IB0wFBVV95cUxPSFN1ZGJKMDU2YkRlc09aeS1DS1pXWEpLcVVFZlhpdjN6Tm5vRnY3ZXRjVnhYQ0VGdFVEOU5tQlFBRW9pemJxd0p2ZTBYYWxMVVRnUlk5S3J0T2ZkOXFaYzFENVNEWEJaNVRaU3hTcFJfSUpxdC1RV1BTQ1N4bVBEaWhIMURWSTVxTmVjb2VJVXpBMkVKLXRwazlCY0hMR1c3NUMwWHhiSG83WDFBdVdYbDVjTEh6SjRRUnduYkNxMk5hYnBvUzZVT3ZpYWRMcGo1SGo0?oc=5",
-        "date": "2026-12-26T02:00:20+00:00"
-      },
-      {
-        "title": "India-NZ FTA Includes Safeguards For Kashmir Apple Industry: Sitharaman",
-        "source": "The Global Kashmir",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDRKZmN3OUhzdjdxd2lxbVFMdmk4bllWZlJFNTY0c3UxTm5EdkRtdHYybEE4eFh5Z3NQSXFXdGN1M0VvVWxZSFhtTTY5UzV1RDJxZGlrNkUxWi1PNlJtMmItZ0pKTXQ1Qm0zd0o0QlFEUzZzN0xCUUxJT05XSXVQRGE4VzZqM0Z5Y0ROUjZ2UDNXS0F3c1JIYVRSaFFNSTRtdGc?oc=5",
-        "date": "2026-12-25T10:00:47+00:00"
       }
     ]
   },
   "Oman": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": [
       {
@@ -72,9 +72,15 @@
     ]
   },
   "United Kingdom (UK)": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": [
+      {
+        "title": "India notifies 2nd phase of UK trade pact concessions from January 1 | The Pioneer Dehradun - newspaper",
+        "source": "Magzter",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYXlZLVM0REhvakw2TDVJZmdPc004VVk2R19WSDYxX0xsdXRqWmxyZGkwVjE1N1BkR1pHaXRHQ1hYRlA5dGRJSXBTQnBuWW02LVY4OUlPaGYtemVQbzZOcHpZMDdPVjlsRWFxb05VY0NVQXJQYXpSdEVDV2V3NmxwZUxnWk02MVRqdFktbXh0OGY4SW5PcGh2ZVZQeTd2VXlOcktuRlVfQWwxdVpKSTJwYnMzUTNxejBrcmM0WUJBUE9PM1VBdndKZE01OA?oc=5",
+        "date": "2027-01-01T09:06:17+00:00"
+      },
       {
         "title": "India slashes tariffs on Scotch whisky, beer, gin from January 1 under second phase of UK trade deal",
         "source": "Telegraph India",
@@ -92,17 +98,11 @@
         "source": "Deccan Herald",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQURvYzRZTGlYUndvZ3JFd1RTb25KYTNOdjVSbl9RaDFzeXM2eVhKMXlfRlNCMXZzWlhtSFVOSGZMVnkzVWJ3Tzg5MUhfRlBsZWN5b3lBUV9wT0ZqcFllZGxZdkdKNnBBaDJ3R2d5dGE4NWloNlVOS1kwR3NsWFJ4T1RGcmRMU2RoTzlwRzh0NTAzbjBrU1RTLVd0eFZNUEdGRHhBbm1hVDdhSnJlTzBnQkxPUGhJUkRIWmNyenRoWF9DSE1NcUo0M2t1cHI?oc=5",
         "date": "2026-12-31T11:31:51+00:00"
-      },
-      {
-        "title": "India-UK trade deal: British whisky, cars and food imports get new duty cuts from January 1",
-        "source": "Open Magazine",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREVrS0RldEtQU2JLWk1HT3FOTmppS2pYT0NQMlBmYTkwM2VlMkdnWTdibXlJTEo2UnFVOFBnb0l5SE50Q3JwTDVkOVpVT3ZsdU9laDlzc2dpRGw0T2NqM3BKRTZCekl6eFhXell2LTBEeHRpcWZseXZRZGhWZEJEOUR0YTJVbk12SlBMSTBrcnFBMUUtd1o2elRnejdtaC16ME5xUWRRRHdtUGxrMG1CS0JHd1RtVF9HcWNuUUJULXNWNWhM?oc=5",
-        "date": "2026-12-31T10:31:32+00:00"
       }
     ]
   },
   "European Free Trade Association (EFTA)": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": [
       {
@@ -132,9 +132,15 @@
     ]
   },
   "Australia": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": [
+      {
+        "title": "Government Notifies Sixth Tranche of Tariff Concessions under India–Australia ECTA, Effective January 1, 2027",
+        "source": "A2Z Taxcorp LLP",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMFc2eUs1UkVjd2REZ0otTU5GVzA2RldsMzRZUGhSNEV2WnluVmU1eFRZT2l0NTlrVkhNd3gwa05Zb2Rva0U3SlpSNUh0VjVRb1E1SkZjTk93dmdnOWVJV1hxNXlIbTJxZUdHRVJseTZuSGtwN1RCZ3ZIU0NPRHBvU1p6dUxMU2hmektOd215a1VCa2hnX1pRNnBveHRkRzhZR2FpaFhoeno5TkFQdTVDTTh5QktuczF1NzFBWjZFcnFQWE5zT1htQVpKQQ?oc=5",
+        "date": "2026-12-31T21:28:43+00:00"
+      },
       {
         "title": "Four years of ECTA mark stronger trade ties with Australia and greater opportunities for India says Piyush Goyal",
         "source": "News On AIR",
@@ -148,12 +154,6 @@
         "date": "2026-12-31T15:34:29+00:00"
       },
       {
-        "title": "Government Notifies Sixth Tranche of Tariff Concessions under India–Australia ECTA, Effective January 1, 2027",
-        "source": "A2Z Taxcorp LLP",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMFc2eUs1UkVjd2REZ0otTU5GVzA2RldsMzRZUGhSNEV2WnluVmU1eFRZT2l0NTlrVkhNd3gwa05Zb2Rva0U3SlpSNUh0VjVRb1E1SkZjTk93dmdnOWVJV1hxNXlIbTJxZUdHRVJseTZuSGtwN1RCZ3ZIU0NPRHBvU1p6dUxMU2hmektOd215a1VCa2hnX1pRNnBveHRkRzhZR2FpaFhoeno5TkFQdTVDTTh5QktuczF1NzFBWjZFcnFQWE5zT1htQVpKQQ?oc=5",
-        "date": "2026-12-31T15:28:42+00:00"
-      },
-      {
         "title": "Customs Duty Rates Revised Under India-Australia ECTA from 1 January 2027",
         "source": "TaxGuru",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0Ntb040N3lrYS01WlA5WFJTUFZrcHR4OXdWelJSby1jdDFESFJZLVphR1BzV0tYSW1fRG1uYkx1RTI0bHhKZWxhYkcxeGdRUTNTek5PSVE0N2xoWTdWVmxWUDJaTmxVVUY1MHd1TmdXOVlONGwzbjVrdWZBR3dadjA1T2RLNWRJQUtRWXN3Skd2TkRIUE5LTWhtaWZQQ2c?oc=5",
@@ -162,32 +162,32 @@
     ]
   },
   "United Arab Emirates (UAE)": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": []
   },
   "Mauritius": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": []
   },
   "Malaysia": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": []
   },
   "Japan": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": []
   },
   "Nepal": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": []
   },
   "ASEAN": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": [
       {
@@ -217,7 +217,7 @@
     ]
   },
   "South Korea": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": [
       {
@@ -241,12 +241,12 @@
     ]
   },
   "Singapore": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": []
   },
   "South Asia": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": [
       {
@@ -258,7 +258,7 @@
     ]
   },
   "Thailand": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": [
       {
@@ -270,7 +270,7 @@
     ]
   },
   "Sri Lanka": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": [
       {
@@ -300,7 +300,7 @@
     ]
   },
   "Bhutan": {
-    "checked": "2026-12-31T21:02:35.060494+00:00",
+    "checked": "2027-01-01T10:12:00.745519+00:00",
     "limited": false,
     "items": []
   }
